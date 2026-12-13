@@ -1,23 +1,50 @@
-# Vortex Zero — Agent Skills & Remote MCP
+# Vortex Zero — Agent Skills (`skills.sh`) & Zero-Auth Remote MCP
 
-Official public agent skills repository for **[Vortex Zero](https://vortexzero.com)** (operated by [Demist AI, Inc.](https://demist.ai)) — **15 free, zero-signup developer & website tools** plus a **15-tool zero-auth Remote MCP server**.
+Official public Agent Skills & Remote MCP repository for **[Vortex Zero](https://vortexzero.com)** (operated by [Demist AI, Inc.](https://demist.ai)) — **15 free, zero-signup developer & website tools** plus a **15-tool zero-auth Remote MCP server** (`https://vortexzero.com/mcp`).
 
-## Install Agent Skills (`skills.sh`)
+Works with **Claude Code, Cursor, Antigravity, Windsurf, OpenAI Codex, Cline, Gemini CLI, and OpenCode** across **Next.js, Vite, Astro, React, Vue, Svelte, Tailwind CSS, and static HTML** projects.
 
-Works with **Claude Code, Cursor, Antigravity, Codex, Windsurf, Cline, and OpenCode**:
+---
+
+## Install All 9 Agent Skills (`skills.sh`)
 
 ```bash
 npx skills add startupskateboard/vortexzero-skills
 ```
 
 ### Included Skills
-| Skill | What It Enables |
+| Skill | Best For / Keywords |
 | :--- | :--- |
-| **`vortexzero-launch-audit`** | Pre-Flight Launch Gate (`PASS/WARN/FAIL`), real Chromium UX/WCAG contrast checks, Technical SEO raw-vs-rendered diffs, AEO/AI-search readiness, Competitor Showdown & IndexNow instant search pings. |
-| **`vortexzero-dropin-stack`** | Provision and embed 2 KB cookie-free Live Analytics HUD + Mini-Sentry crashes, 6 KB Shadow DOM Live Support Chat Bubble, HTML/JSON Form Backend, 5-min Uptime & SSL Monitor + live SVG badges, dynamic 1200×630 OG Social Cards, and Public Feature Voting Boards. |
-| **`vortexzero-icons`** | Search 2,833 verified MIT/ISC Lucide & Heroicons SVGs/JSX via Vortex Zero so coding agents never hallucinate broken `<svg>` paths. |
+| **`vortexzero-launch-audit`** | Pre-Flight Launch Gate (`PASS/WARN/FAIL`), real Chromium UX/WCAG checks, Technical SEO, AEO/GEO, Competitor Showdown & IndexNow. |
+| **`vortexzero-dropin-stack`** | Full zero-signup drop-in website stack: analytics HUD, live chat, forms, uptime monitor, OG cards & voting boards. |
+| **`vortexzero-icons`** | Search 2,833 authentic MIT/ISC Lucide & Heroicons SVGs/JSX so coding agents never hallucinate broken `<svg>` paths. |
+| **`seo-aeo-audit`** | Technical SEO raw-vs-rendered hydration diffs, AEO/GEO AI Search Readiness (ChatGPT, Perplexity, Claude), `llms.txt` & IndexNow. |
+| **`cookie-free-analytics`** | Free Plausible/Fathom + Mini-Sentry alternative: 2 KB cookie-free analytics HUD, Core Web Vitals (`LCP`/`CLS`), JS crashes & rage clicks. |
+| **`live-support-chat`** | Free Intercom/Crisp/Zendesk alternative: 6 KB Shadow DOM live chat bubble, Slack/Discord pings & 1-tap signed mobile replies. |
+| **`uptime-status-page`** | Free UptimeRobot/BetterStack alternative: 5-min HTTP & SSL expiry monitoring, live SVG status badges & public `/status/<id>` pages. |
+| **`form-waitlist-backend`** | Free Formspree/Web3Forms alternative: zero-signup HTML/JSON forms & waitlists, honeypot spam filter, CSV export & webhooks. |
+| **`wcag-ux-audit`** | Real Chromium UX critique, WCAG 2.2 AA/AAA contrast checker, mobile overflow checks, dynamic 1200×630 OG cards & voting boards. |
 
-## Connect Remote MCP Directly (Zero Auth)
+---
+
+## Replaces \$250+/mo of Paid Web SaaS — Free, Zero Signup
+
+| Paid SaaS Replaced | Vortex Zero Tool | Live URL |
+| :--- | :--- | :--- |
+| **Plausible / Fathom** + **Sentry** | 2 KB Cookie-Free Live Analytics HUD + Mini-Sentry JS Crashes & Core Web Vitals | https://vortexzero.com/analytics |
+| **Intercom / Crisp / Zendesk** | 6 KB Shadow DOM Live Support Chat + Slack/Discord 1-Tap Mobile Replies | https://vortexzero.com/chat |
+| **Formspree / Web3Forms / Basin** | Zero-Signup HTML & JSON Form / Waitlist Backend + Webhooks + CSV | https://vortexzero.com/forms |
+| **UptimeRobot / BetterStack** | 5-Min Uptime & SSL Expiry Monitor + Live SVG Badges + Public Status Pages | https://vortexzero.com/uptime |
+| **Canny / Featurebase** | Public Feature Voting Board + Coding-Agent Spec Prompts | https://vortexzero.com/roadmap |
+| **Markup.io / Pastel** | Visual Pinned Website Feedback & Annotated Screenshots | https://vortexzero.com/feedback |
+| **Placid / Bannerbear** | Instant Dynamic 1200×630 Open Graph Social Card API | https://vortexzero.com/og |
+| **Screaming Frog / Lighthouse** | Pre-Flight Launch Gate, AI Website Critic, Technical SEO & AEO/GEO Audits | https://vortexzero.com/critic |
+
+---
+
+## Connect Zero-Auth Remote MCP Directly
+
+Works out of the box with **zero API keys or OAuth**:
 
 ```json
 {
@@ -29,8 +56,28 @@ npx skills add startupskateboard/vortexzero-skills
 }
 ```
 
+### All 15 Remote MCP Tools
+1. `vortexzero_preflight` — Ship/no-ship `PASS / WARN / FAIL` release gate
+2. `vortexzero_critic` — Real Chromium UX, mobile overflow, console & contrast critique
+3. `vortexzero_seo_audit` — Raw vs. rendered Technical SEO audit
+4. `vortexzero_aeo_audit` — AEO / GEO & AI Search crawler readiness audit
+5. `vortexzero_compare` — Side-by-side competitor UX/SEO/AEO benchmark
+6. `vortexzero_indexnow_submit` — Pre-submit indexability check + IndexNow instant ping
+7. `vortexzero_create_analytics` — Provision 2 KB cookie-free Analytics HUD + Mini-Sentry
+8. `vortexzero_analytics_summary` — Live visitors, Core Web Vitals & AI referrer radar
+9. `vortexzero_live_errors` — Deduplicated JS stack traces & rage-click hotspots
+10. `vortexzero_create_form` — Provision HTML/JSON form & waitlist endpoint
+11. `vortexzero_read_submissions` — Read form/waitlist entries directly in your editor
+12. `vortexzero_create_uptime_monitor` — Provision 5-min uptime + SSL monitor & status badge
+13. `vortexzero_create_roadmap` / `vortexzero_roadmap_items` — Feature voting boards & specs
+14. `vortexzero_chat_inbox` — Read live visitor support chat threads & page context
+15. `vortexzero_find_icon` & `vortexzero_contrast_check` — 2,833 Lucide/Heroicons SVGs & WCAG 2.2 AA contrast
+
+---
+
+## Links & Discovery Manifests
 - **Website:** https://vortexzero.com
-- **MCP Setup Docs:** https://vortexzero.com/mcp
+- **MCP Setup Guide:** https://vortexzero.com/mcp
 - **MCP Discovery Card:** https://vortexzero.com/.well-known/mcp.json
 - **Public REST API Docs:** https://vortexzero.com/developers
 - **LLMs Full Reference:** https://vortexzero.com/llms-full.txt
