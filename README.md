@@ -58,20 +58,20 @@ Works out of the box with **zero API keys or OAuth**:
 
 ### All 15 Remote MCP Tools
 1. `vortexzero_preflight` — Ship/no-ship `PASS / WARN / FAIL` release gate
-2. `vortexzero_critic` — Real Chromium UX, mobile overflow, console & contrast critique
+2. `vortexzero_ux_measure` — Real Chromium 1440px/390px WCAG 2.2 contrast, mobile overflow & console critique
 3. `vortexzero_seo_audit` — Raw vs. rendered Technical SEO audit
 4. `vortexzero_aeo_audit` — AEO / GEO & AI Search crawler readiness audit
-5. `vortexzero_compare` — Side-by-side competitor UX/SEO/AEO benchmark
-6. `vortexzero_indexnow_submit` — Pre-submit indexability check + IndexNow instant ping
+5. `vortexzero_compare_sites` — Side-by-side competitor UX/SEO/AEO benchmark + AI Win-Plan
+6. `vortexzero_submit_indexnow` — Pre-submit indexability check + IndexNow instant ping
 7. `vortexzero_create_analytics` — Provision 2 KB cookie-free Analytics HUD + Mini-Sentry
 8. `vortexzero_analytics_summary` — Live visitors, Core Web Vitals & AI referrer radar
 9. `vortexzero_live_errors` — Deduplicated JS stack traces & rage-click hotspots
 10. `vortexzero_create_form` — Provision HTML/JSON form & waitlist endpoint
 11. `vortexzero_read_submissions` — Read form/waitlist entries directly in your editor
-12. `vortexzero_create_uptime_monitor` — Provision 5-min uptime + SSL monitor & status badge
-13. `vortexzero_create_roadmap` / `vortexzero_roadmap_items` — Feature voting boards & specs
+12. `vortexzero_uptime_monitor` — Provision or check 5-min uptime + SSL monitor & status badge
+13. `vortexzero_roadmap_top_requests` — Fetch top-voted feature requests & engineering specs
 14. `vortexzero_chat_inbox` — Read live visitor support chat threads & page context
-15. `vortexzero_find_icon` & `vortexzero_contrast_check` — 2,833 Lucide/Heroicons SVGs & WCAG 2.2 AA contrast
+15. `vortexzero_find_icon` — Search 2,833 authentic MIT/ISC Lucide & Heroicons SVGs/JSX
 
 ---
 

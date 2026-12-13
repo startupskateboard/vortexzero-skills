@@ -8,7 +8,7 @@ description: Free zero-signup UptimeRobot and BetterStack alternative. Create a 
 Monitor any public website or API endpoint every 5 minutes without creating an account—and embed a live status badge linked to a hosted public status page.
 
 ## Quick Setup via MCP (`https://vortexzero.com/mcp`) or REST API
-1. **Create Monitor:** Call `vortexzero_create_uptime_monitor(url, label?, webhook_url?)` via MCP (or `POST https://vortexzero.com/api/uptime/monitors`).
+1. **Create Monitor:** Call `vortexzero_uptime_monitor(url, label?, webhook_url?)` via MCP (or `POST https://vortexzero.com/api/uptime/monitors`).
 2. **Embed Live SVG Status Badge Linked to Public Status Page:**
    ```html
    <a href="https://vortexzero.com/status/<monitor_id>" target="_blank" rel="noopener">

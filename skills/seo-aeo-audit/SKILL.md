@@ -10,8 +10,8 @@ Run real-browser Technical SEO and AI Search (AEO/GEO) audits and submit fresh U
 ## Remote MCP Endpoint (`https://vortexzero.com/mcp`)
 1. **Technical SEO Studio (`vortexzero_seo_audit(url)`)** — Compares raw HTML against Playwright Chromium-rendered DOM to detect SPA/JS hydration gaps, missing `<title>`/`<meta description>`, broken canonicals, accidental `noindex` traps, invalid JSON-LD, `robots.txt` blocks, and sitemap issues.
 2. **AEO & GEO Studio (`vortexzero_aeo_audit(url)`)** — Checks crawler access for `OAI-SearchBot`, `GPTBot`, `PerplexityBot`, `ClaudeBot`, and `Google-Extended`, validates `/llms.txt`, structured FAQ/Organization schema, and citation-ready answer structure.
-3. **Competitor Showdown (`vortexzero_compare(url_a, url_b)`)** — Side-by-side UX, SEO, and AEO scoring against any competitor URL.
-4. **IndexNow Instant Search Submitter (`vortexzero_indexnow_submit(site_url, key, urls?)`)** — Validates indexability and pings IndexNow endpoints across Bing, ChatGPT Search, Copilot, and DuckDuckGo.
+3. **Competitor Showdown (`vortexzero_compare_sites(url_a, url_b)`)** — Side-by-side UX, SEO, and AEO scoring against any competitor URL.
+4. **IndexNow Instant Search Submitter (`vortexzero_submit_indexnow(url, key?, urls?)`)** — Validates indexability and pings IndexNow endpoints across Bing, ChatGPT Search, Copilot, and DuckDuckGo.
 
 ## Direct HTTP Call (No MCP Client Needed)
 ```bash
