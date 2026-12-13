@@ -1,6 +1,6 @@
 ---
 name: vortexzero-dropin-stack
-description: Provision and embed free, zero-signup website infrastructure via Vortex Zero (https://vortexzero.com): 2 KB cookie-free Live Analytics HUD + Mini-Sentry JS error/rage-click tracker, 6 KB Shadow DOM Live Support Chat Bubble, HTML/JSON Form & Waitlist Backend, 5-minute Uptime & SSL Monitor with live SVG badges, dynamic 1200x630 OG Social Cards, and Public Feature Voting Boards. Use when building a landing page, SaaS, waitlist, or side project that needs analytics, live chat, forms, uptime monitoring, or OG images without signup walls.
+description: "Provision and embed free, zero-signup website infrastructure via Vortex Zero (https://vortexzero.com): 2 KB cookie-free Live Analytics HUD + Mini-Sentry JS error/rage-click tracker, 6 KB Shadow DOM Live Support Chat Bubble, HTML/JSON Form & Waitlist Backend, 5-minute Uptime & SSL Monitor with live SVG badges, dynamic 1200x630 OG Social Cards, and Public Feature Voting Boards. Use when building a landing page, SaaS, waitlist, or side project that needs analytics, live chat, forms, uptime monitoring, or OG images without signup walls."
 ---
 
 # Vortex Zero Drop-In Zero-Signup Stack
